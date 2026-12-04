@@ -1,6 +1,6 @@
 {
-  "computed_at_utc": "2026-12-02T22:07:50.035101+00:00",
-  "computed_at_ist": "2026-12-03 03:37:50 IST",
+  "computed_at_utc": "2026-12-04T01:37:24.700803+00:00",
+  "computed_at_ist": "2026-12-04 07:07:24 IST",
   "by_owner": {
     "164373377": {
       "median_calls_after_dnp": 1.0,
@@ -11,7 +11,7 @@
         },
         {
           "reason": "No Need / Wrong Fit",
-          "n": 2
+          "n": 3
         },
         {
           "reason": "Timing / Not Now",
@@ -351,7 +351,12 @@
     },
     "164253075": {
       "median_calls_after_dnp": 2.0,
-      "top_reasons": []
+      "top_reasons": [
+        {
+          "reason": "Unresponsive / Ghosted",
+          "n": 1
+        }
+      ]
     },
     "163983265": {
       "median_calls_after_dnp": 2.0,
