@@ -1,30 +1,13 @@
 {
-  "computed_at_utc": "2026-12-22T07:10:29.938529+00:00",
-  "computed_at_ist": "2026-12-22 12:40:29 IST",
+  "computed_at_utc": "2026-12-23T06:37:30.506644+00:00",
+  "computed_at_ist": "2026-12-23 12:07:30 IST",
   "by_owner": {
-    "162134439": {
-      "median_calls_after_dnp": 1.0,
-      "top_reasons": [
-        {
-          "reason": "No Budget",
-          "n": 1
-        },
-        {
-          "reason": "Timing / Not Now",
-          "n": 1
-        },
-        {
-          "reason": "Unresponsive / Ghosted",
-          "n": 1
-        }
-      ]
-    },
     "164373377": {
       "median_calls_after_dnp": 1.0,
       "top_reasons": [
         {
           "reason": "Service Value Issue",
-          "n": 6
+          "n": 7
         },
         {
           "reason": "No Need / Wrong Fit",
@@ -94,6 +77,23 @@
     "164757276": {
       "median_calls_after_dnp": 3.0,
       "top_reasons": []
+    },
+    "162134439": {
+      "median_calls_after_dnp": 1,
+      "top_reasons": [
+        {
+          "reason": "No Budget",
+          "n": 1
+        },
+        {
+          "reason": "Timing / Not Now",
+          "n": 1
+        },
+        {
+          "reason": "Unresponsive / Ghosted",
+          "n": 1
+        }
+      ]
     },
     "162063126": {
       "median_calls_after_dnp": 1.0,
@@ -405,7 +405,7 @@
       ]
     },
     "162063143": {
-      "median_calls_after_dnp": 0.0,
+      "median_calls_after_dnp": 0,
       "top_reasons": [
         {
           "reason": "No Need / Wrong Fit",
